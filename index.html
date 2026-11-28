@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>🏭 نظام حصر وإدارة معدات المصنع</title>
+
+  <!-- الأيقونة الصغيرة في المتصفح والموبايل -->
+  <link rel="icon" type="image/svg+xml" href="logo.svg">
+  <link rel="apple-touch-icon" href="logo.svg">
+
+  <!-- بيانات المعاينة المصغرة عند مشاركة الرابط (واتساب / تليجرام / فيسبوك) -->
+  <meta property="og:title" content="🏭 نظام حصر وإدارة معدات المصنع">
+  <meta property="og:description" content="نظام متكامل لمتابعة المعدات، الصيانة الدورية، مسح الباركود، والتقارير.">
+  <meta property="og:image" content="logo.svg">
+  <meta property="og:type" content="website">
+
+  <!-- ضع رابط تطبيق Google Apps Script الخاص بك هنا -->
+  <script>
+    var APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyh7LNn9mAR5fx3kRmyh95VtEUnfAXj3ykdz58Hw29jLP8xevCJd6cDNcCxnLa3JkeHBQ/execا";
+    setTimeout(function() {
+      if (APPS_SCRIPT_URL && APPS_SCRIPT_URL.indexOf("http") === 0) {
+        window.location.replace(APPS_SCRIPT_URL);
+      }
+    }, 800);
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(135deg, #1F4E79, #0D2B45);
+      color: #ffffff;
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      text-align: center;
+    }
+    .logo-box {
+      width: 110px;
+      height: 110px;
+      margin-bottom: 18px;
+      filter: drop-shadow(0 8px 16px rgba(0,0,0,0.3));
+      animation: pulse 1.6s infinite ease-in-out;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+    }
+    h2 { margin: 0 0 8px; font-size: 1.4rem; }
+    p { margin: 0 0 20px; color: #cbd5e1; font-size: 0.95rem; }
+    .btn {
+      background: #FB8500;
+      color: #fff;
+      text-decoration: none;
+      padding: 10px 24px;
+      border-radius: 25px;
+      font-weight: bold;
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <img src="logo.svg" alt="شعار نظام المعدات" class="logo-box">
+  <h2>نظام حصر وإدارة معدات المصنع</h2>
+  <p>جاري فتح النظام...</p>
+  <a id="directLink" href="#" class="btn">اضغط هنا للدخول المباشر</a>
+
+  <script>
+    document.getElementById('directLink').href = APPS_SCRIPT_URL;
+  </script>
+</body>
+</html>
