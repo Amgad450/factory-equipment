@@ -1,0 +1,15 @@
+{
+  "name": "نظام إدارة معدات المصنع",
+  "short_name": "المعدات",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#1F4E79",
+  "theme_color": "#1F4E79",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
